@@ -1,0 +1,24 @@
+# cSpell:ignore agentest genai pytest jsonl
+title: agentest
+registryType: utilities
+language: python
+tags:
+  - testing
+  - pytest
+  - genai
+  - agents
+  - ci
+license: Apache 2.0
+description:
+  pytest for AI Agents. Reads OpenTelemetry GenAI traces (OTLP/JSON, JSONL or
+  protobuf) that an agent already emitted and runs deterministic checks on
+  them offline, with no model call, for example tool-call order,
+  prerequisites and approval before a state-changing call. Exits 1 when a
+  check fails, so it can gate CI, and can write its verdicts back as
+  gen_ai.evaluation.result events.
+authors:
+  - name: Srinivas Padmanabhuni
+    url: https://github.com/srpadmanabhuni
+urls:
+  repo: https://github.com/srpadmanabhuni/agentest
+createdAt: 2026-12-29
